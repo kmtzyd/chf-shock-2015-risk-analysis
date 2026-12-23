@@ -21,11 +21,11 @@ From September 2011 to January 2015, the Swiss National Bank (SNB) held EUR/CHF 
 
 | # | Notebook | Content |
 |---|---|---|
-| 01 | [Background and data](notebooks/01_background_and_data.ipynb) | ECB data, the three periods, the 15 January jump |
-| 02 | [The market on 15 January](notebooks/02_market_on_jan15.ipynb) | How exits work, three reported fills, a hypothetical order book |
-| 03 | [One leveraged position](notebooks/03_position_and_leverage.ipynb) | Kurumi's 24× trade, implied fill, broker credit risk |
-| 04 | [Why the risk models failed](notebooks/04_model_failure.ipynb) | Volatility, skewness, VaR and ES, leverage stress test |
-| 05 | [Conclusion](notebooks/05_conclusion.ipynb) | Findings, lessons for risk management, limitations |
+| 01 | [Background and data](Notebook/01_background_and_data.ipynb) | ECB data, the three periods, the 15 January jump |
+| 02 | [The market on 15 January](Notebook/02_market_on_jan15.ipynb) | How exits work, three reported fills, a hypothetical order book |
+| 03 | [One leveraged position](Notebook/03_position_and_leverage.ipynb) | Kurumi's 24× trade, implied fill, broker credit risk |
+| 04 | [Why the risk models failed](Notebook/04_model_failure.ipynb) | Volatility, skewness, VaR and ES, leverage stress test |
+| 05 | [Conclusion](Notebook/05_conclusion.ipynb) | Findings, lessons for risk management, limitations |
 
 ## Data
 
